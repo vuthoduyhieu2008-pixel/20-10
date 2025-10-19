@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chúc mừng 20/10</title>
+  <style>
+    :root {
+      --bg: #fff6fb;
+      --accent: #ff6fa3;
+      --accent-2: #ffd6ea;
+      --text: #3a2430;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, var(--accent-2), #fff);
+      color: var(--text);
+    }
+
+    header {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .card {
+      max-width: 1000px;
+      margin: 20px auto;
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.9),
+        rgba(255, 255, 255, 0.8)
+      );
+      border-radius: 20px;
+      box-shadow: 0 8px 30px rgba(58, 36, 48, 0.08);
+      padding: 32px;
+    }
+
+    .hero {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .hero .left {
+      flex: 1;
+      min-width: 260px;
+    }
+
+    .hero h1 {
+      font-size: 38px;
+      margin: 0;
+      color: var(--accent);
+    }
+
+    .hero p {
+      margin: 12px 0 20px;
+      font-size: 18px;
+    }
+
+    .btn {
+      background: var(--accent);
+      color: white;
+      padding: 10px 16px;
+      border-radius: 12px;
+      border: 0;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .btn.secondary {
+      background: transparent;
+      color: var(--accent);
+      border: 2px solid var(--accent);
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 110px;
+      border-radius: 12px;
+      padding: 12px;
+      border: 1px solid #f0cfe0;
+      font-size: 16px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .photo {
+      height: 120px;
+      border-radius: 12px;
+      background-size: cover;
+      background-position: center;
+      box-shadow: 0 6px 16px rgba(58, 36, 48, 0.06);
+    }
+
+    footer {
+      margin-top: 18px;
+      text-align: center;
+      color: #7a5a61;
+      font-size: 14px;
+    }
+
+    .petal {
+      position: fixed;
+      pointer-events: none;
+      left: -50px;
+      top: -50px;
+      opacity: 0.95;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(-10vh) rotate(0);
+      }
+      100% {
+        transform: translateY(120vh) rotate(540deg);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero h1 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h2 style="margin:0;font-weight:600;color:#a13a67">
+      20 Tháng 10 — Ngày Phụ Nữ Việt Nam
+    </h2>
+  </header>
+
+  <main class="card" id="page">
+    <section class="hero">
+      <div class="left">
+        <h1>Chúc mừng 20/10</h1>
+        <p>
+          Gửi đến những người phụ nữ tuyệt vời: chúc bạn luôn tươi xinh, mạnh mẽ
+          và tràn đầy yêu thương.
+        </p>
+
+        <div>
+          <textarea id="customMessage">
+Chúc bạn một ngày 20/10 thật vui vẻ và hạnh phúc!
+          </textarea>
+        </div>
+
+        <div style="margin-top:12px">
+          <button class="btn" id="applyBtn">Hiển thị lời chúc</button>
+          <button class="btn secondary" id="printBtn">In / Tải xuống</button>
+        </div>
+
+        <div style="margin-top:16px">
+          <strong>Lời chúc hiển thị:</strong>
+          <div
+            id="displayText"
+            style="margin-top:8px;padding:12px;border-radius:10px;background:#fff0f6;border:1px solid #ffdbe8"
+          >
+            Chúc bạn một ngày 20/10 thật vui vẻ và hạnh phúc!
+          </div>
+        </div>
+      </div>
+
+      <div class="decor">
+        <img
+          src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><defs><linearGradient id='g' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='%23fff'/><stop offset='1' stop-color='%23ff9cc2'/></linearGradient></defs><g><circle cx='100' cy='86' r='54' fill='url(%23g)'/><path d='M100 40 L113 80 L152 84 L121 108 L130 148 L100 126 L70 148 L79 108 L48 84 L87 80 Z' fill='%23fff' opacity='0.12'/></g></svg>"
+          alt="flower"
+        />
+      </div>
+    </section>
+
+    <section style="margin-top:18px">
+      <h3 style="margin:8px 0 12px">Ảnh kỷ niệm</h3>
+      <div class="gallery" id="gallery">
+        <div
+          class="photo"
+          style="background-image:url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=60')"
+        ></div>
+        <div
+          class="photo"
+          style="background-image:url('https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=800&q=60')"
+        ></div>
+        <div
+          class="photo"
+          style="background-image:url('https://images.unsplash.com/photo-1520975911308-76f1d1b1f7a6?auto=format&fit=crop&w=800&q=60')"
+        ></div>
+        <div
+          class="photo"
+          style="background-image:url('https://images.unsplash.com/photo-1511918984145-48de785d4c4c?auto=format&fit=crop&w=800&q=60')"
+        ></div>
+      </div>
+    </section>
+
+    <footer>
+      <div style="margin-top:14px">
+        Muốn chỉnh màu, thay ảnh, thêm nhạc hoặc gửi qua mạng xã hội? Nhấn xuống
+        để yêu cầu chỉnh sửa.
+      </div>
+    </footer>
+  </main>
+
+  <!-- Container cho cánh hoa -->
+  <div id="petals"></div>
+
+  <!-- SCRIPT ĐẶT ĐÚNG VỊ TRÍ -->
+  <script>
+    document.getElementById("applyBtn").addEventListener("click", () => {
+      const t = document.getElementById("customMessage").value.trim();
+      document.getElementById("displayText").textContent =
+        t || "Chúc bạn một ngày 20/10 thật vui vẻ và hạnh phúc!";
+    });
+
+    document.getElementById("printBtn").addEventListener("click", () => {
+      window.print();
+    });
+
+    const petals = document.getElementById("petals");
+    const colors = ["#ffc1dc", "#ffd6ea", "#ff9cc2", "#fff0f6"];
+
+    function makePetal() {
+      const el = document.createElement("div");
+      el.className = "petal";
+      const size = 14 + Math.random() * 28;
+      el.style.width = size + "px";
+      el.style.height = size + "px";
+      el.style.left = Math.random() * 100 + "%";
+      el.style.top = "-20px";
+      el.style.opacity = 0.9 * Math.random() + 0.1;
+      el.style.transform =
+        "translateY(-10vh) rotate(" + Math.random() * 360 + "deg)";
+      el.style.background =
+        colors[Math.floor(Math.random() * colors.length)];
+      el.style.borderRadius = "50% 50% 45% 55%";
+      const duration = 6 + Math.random() * 6;
+      el.style.animation = "fall " + duration + "s linear forwards";
+      el.style.zIndex = 9999;
+      petals.appendChild(el);
+      setTimeout(() => el.remove(), (duration + 0.5) * 1000);
+    }
+
+    setInterval(makePetal, 350);
+
+    const gallery = document.getElementById("gallery");
+    gallery.addEventListener("click", (e) => {
+      if (!e.target.classList.contains("photo")) return;
+      const url = prompt("Dán URL ảnh mới (hoặc để trống để giữ nguyên):");
+      if (url) e.target.style.backgroundImage = `url('${url}')`;
+    });
+
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "m" || e.key === "M") {
+        document.getElementById("customMessage").focus();
+      }
+    });
+  </script>
+</body>
+</html>

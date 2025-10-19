@@ -1,0 +1,36 @@
+:root{
+--bg:#fff6fb; --accent:#ff6fa3; --accent-2:#ffd6ea; --text:#3a2430;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:linear-gradient(180deg,var(--accent-2),#fff); color:var(--text);}
+header{padding:40px 20px; text-align:center}
+.card{max-width:1000px;margin:20px auto;background:linear-gradient(180deg,rgba(255,255,255,0.9),rgba(255,255,255,0.8)); border-radius:20px; box-shadow:0 8px 30px rgba(58,36,48,0.08); padding:32px}
+.hero{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.hero .left{flex:1;min-width:260px}
+.hero h1{font-size:38px;margin:0;color:var(--accent)}
+.hero p{margin:12px 0 20px;font-size:18px}
+.cta{display:inline-flex;gap:10px}
+.btn{background:var(--accent);color:white;padding:10px 16px;border-radius:12px;border:0;cursor:pointer;font-weight:600}
+.btn.secondary{background:transparent;color:var(--accent);border:2px solid var(--accent);}
+.decor{width:220px;height:220px;border-radius:50%;background:radial-gradient(circle at 30% 30%, #fff, rgba(255,255,255,0.6)),linear-gradient(180deg,var(--accent),#ff9cc2);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(255,110,150,0.14)}
+.decor img{width:70%;height:auto;border-radius:50%}
+.message-box{margin-top:18px;display:flex;gap:12px;align-items:flex-start}
+textarea{width:100%;min-height:110px;border-radius:12px;padding:12px;border:1px solid #f0cfe0;font-size:16px}
+.controls{display:flex;gap:10px;align-items:center}
+
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:18px}
+.photo{height:120px;border-radius:12px;background-size:cover;background-position:center;box-shadow:0 6px 16px rgba(58,36,48,0.06)}
+
+
+footer{margin-top:18px;text-align:center;color:#7a5a61;font-size:14px}
+
+
+/* Confetti-ish petals animation */
+.petal{position:fixed;pointer-events:none;left:-50px;top:-50px;opacity:0.95}
+
+
+@keyframes fall{0%{transform:translateY(-10vh) rotate(0)}100%{transform:translateY(120vh) rotate(540deg)}}
+/* small helpers */
+.row{display:flex;gap:12px}
+@media (max-width:640px){.hero h1{font-size:28px}}
